@@ -1,0 +1,18 @@
+{
+  "id": "mediaIsland",
+  "name": "Glass Island",
+  "description": "Dynamic-island style media player: compact pill, expands on hover",
+  "version": "1.6.0",
+  "author": "notinterested",
+  "icon": "music_note",
+  "type": "daemon",
+  "capabilities": [
+    "daemon"
+  ],
+  "component": "./MediaIsland.qml",
+  "settings": "./MediaIslandSettings.qml",
+  "permissions": [
+    "settings_read",
+    "settings_write"
+  ]
+}
